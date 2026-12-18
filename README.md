@@ -1,8 +1,8 @@
 # 5 Slots, $3,847.19 Leak, Day-11 Nudge: Cold-Email Formula
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-u--namduong--dev1809--the--cold--email--subject--line--formula--0cb3ce68-blue)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
-[![GitHub repo](https://img.shields.io/badge/GitHub-Muspinku%2Fmakefun--cold--email--formula--dec18-black)](https://github.com/Muspinku/makefun-cold-email-formula-dec18)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun · u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/Muspinku/makefun-cold-email-formula-dec18/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/Muspinku/makefun-cold-email-formula-dec18/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
 
 Entry for the make.fun bounty
 [u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68):
